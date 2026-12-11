@@ -1,0 +1,161 @@
+# Playtime theme
+
+> Instructions for setting up the Playtime storefront theme in the Shop-On theme editor. Names in bold are labels exactly as the editor shows them. Values in code are typed or picked as written.
+
+## English
+
+- [Badge](https://mtergel.github.io/playtime-docs/en/blocks/badge.md): A small flag or icon with a short line.
+- [Button](https://mtergel.github.io/playtime-docs/en/blocks/button.md): One button with a label and a link.
+- [Buttons](https://mtergel.github.io/playtime-docs/en/blocks/buttons.md): A row that holds one or more buttons.
+- [Subheading](https://mtergel.github.io/playtime-docs/en/blocks/eyebrow.md): A small line above a heading, with an optional icon or leaf sprigs.
+- [Heading](https://mtergel.github.io/playtime-docs/en/blocks/heading.md): A heading. Highlight a few words to put them on a coloured block.
+- [Icon](https://mtergel.github.io/playtime-docs/en/blocks/icon.md): A single icon.
+- [Rating pill](https://mtergel.github.io/playtime-docs/en/blocks/rating-pill.md): Stars with a short line, as a pill or as stacked tiles.
+- [Space](https://mtergel.github.io/playtime-docs/en/blocks/spacer.md): Empty space between blocks.
+- [Sticker](https://mtergel.github.io/playtime-docs/en/blocks/sticker.md): A round sticker with a short word, which can hang over a card's corner.
+- [Text](https://mtergel.github.io/playtime-docs/en/blocks/text.md): A paragraph of text.
+- [Ticker](https://mtergel.github.io/playtime-docs/en/blocks/ticker.md): Short phrases scrolling in a strip.
+- [What's new](https://mtergel.github.io/playtime-docs/en/changelog.md): What changed in each version of Playtime.
+- [Announcement bar](https://mtergel.github.io/playtime-docs/en/global/announcement-bar.md): A strip above the header for short messages.
+- [Footer](https://mtergel.github.io/playtime-docs/en/global/footer.md): The bottom of every page: menus, newsletter signup, social links and payment icons.
+- [Header](https://mtergel.github.io/playtime-docs/en/global/header.md): The top of every page: logo, menu, search, account and cart.
+- [Mega menu](https://mtergel.github.io/playtime-docs/en/global/mega-menu.md): Pictures, cards or products in a top-level menu link's wide panel.
+- [Troubleshooting](https://mtergel.github.io/playtime-docs/en/help/troubleshooting.md): Common problems with Playtime and how to fix them.
+- [404 page](https://mtergel.github.io/playtime-docs/en/pages/main-404.md): The page buyers see when a link leads nowhere.
+- [Article](https://mtergel.github.io/playtime-docs/en/pages/main-article.md): One blog post: title, picture, text and comments.
+- [Blog posts](https://mtergel.github.io/playtime-docs/en/pages/main-blog.md): The list of posts in a blog.
+- [Cart](https://mtergel.github.io/playtime-docs/en/pages/main-cart.md): The cart page: items, quantities, note and checkout.
+- [Collection products](https://mtergel.github.io/playtime-docs/en/pages/main-collection.md): A collection's products, with filters and sorting.
+- [Collections list](https://mtergel.github.io/playtime-docs/en/pages/main-collection-list.md): A page that lists all your collections.
+- [Page](https://mtergel.github.io/playtime-docs/en/pages/main-page.md): The body of a page you wrote in Pages, such as About.
+- [Password](https://mtergel.github.io/playtime-docs/en/pages/main-password.md): What visitors see while your store is behind a password.
+- [Policy](https://mtergel.github.io/playtime-docs/en/pages/main-policy.md): Your store policies: refunds, shipping, privacy and terms.
+- [Product information](https://mtergel.github.io/playtime-docs/en/pages/main-product.md): The product page: gallery, price, options, add to cart and the blocks under it.
+- [Search results](https://mtergel.github.io/playtime-docs/en/pages/main-search.md): Search results, with filters.
+- [Presets](https://mtergel.github.io/playtime-docs/en/presets.md): How the Playtime, Picnic and Meadow presets differ.
+- [Use an app's buy button](https://mtergel.github.io/playtime-docs/en/recipes/app-buy-button.md): Add an installed app's block to the product page.
+- [Fit card photos](https://mtergel.github.io/playtime-docs/en/recipes/card-photos.md): Match the image shape and photo style to your product photos.
+- [Add feature chips to cards](https://mtergel.github.io/playtime-docs/en/recipes/feature-chips.md): Show short features with an icon under the price, from product tags.
+- [Give slides a phone image](https://mtergel.github.io/playtime-docs/en/recipes/phone-slide.md): Add a portrait picture to a slideshow slide for phones.
+- [Lay out product pictures](https://mtergel.github.io/playtime-docs/en/recipes/product-gallery.md): Choose how the product page shows its pictures on a computer.
+- [Transparent header over a slide](https://mtergel.github.io/playtime-docs/en/recipes/transparent-header.md): Let the first slide's picture run behind the header.
+- [Call to action](https://mtergel.github.io/playtime-docs/en/sections/call-to-action.md): One message with a button, beside a picture or video.
+- [Collection cards](https://mtergel.github.io/playtime-docs/en/sections/collection-cards.md): Coloured cards, one per collection, that lead buyers into your range.
+- [Comparison table](https://mtergel.github.io/playtime-docs/en/sections/comparison-table.md): Rows that compare your product with others, with your column highlighted.
+- [Contact form](https://mtergel.github.io/playtime-docs/en/sections/contact-form.md): A contact form card beside your contact details.
+- [Countdown banner](https://mtergel.github.io/playtime-docs/en/sections/countdown-banner.md): A sale card with a live countdown and a row of pictures.
+- [FAQ](https://mtergel.github.io/playtime-docs/en/sections/faq.md): Questions that open to show their answers.
+- [Blog posts carousel](https://mtergel.github.io/playtime-docs/en/sections/featured-blog.md): A carousel of the latest posts from one blog.
+- [Featured product](https://mtergel.github.io/playtime-docs/en/sections/featured-product.md): One product's full buy box: gallery, price, options and add to cart.
+- [Shoppable photo](https://mtergel.github.io/playtime-docs/en/sections/hotspots.md): A wide picture with dots that open products or describe a feature.
+- [Image with text](https://mtergel.github.io/playtime-docs/en/sections/image-with-text.md): One picture in a playful shape beside text, with an optional spinning text ring.
+- [Logo strip](https://mtergel.github.io/playtime-docs/en/sections/logo-strip.md): Partner or press logos sliding past, with a short label.
+- [Scrolling text](https://mtergel.github.io/playtime-docs/en/sections/marquee.md): A line of short phrases scrolling across the page.
+- [Picture tabs](https://mtergel.github.io/playtime-docs/en/sections/media-tabs.md): Tabs that swap a picture or video.
+- [Icon columns](https://mtergel.github.io/playtime-docs/en/sections/multicolumn.md): Columns of icons or pictures with short text, for benefits or steps.
+- [Newsletter](https://mtergel.github.io/playtime-docs/en/sections/newsletter.md): An email signup card.
+- [Product carousel](https://mtergel.github.io/playtime-docs/en/sections/product-carousel.md): A big heading over tabs of products, one collection per tab.
+- [You may also like](https://mtergel.github.io/playtime-docs/en/sections/product-recommendations.md): Products related to the one on the page.
+- [Rich text](https://mtergel.github.io/playtime-docs/en/sections/rich-text.md): Headings, text and a button, centred or to the left.
+- [Scrolling panels](https://mtergel.github.io/playtime-docs/en/sections/scroll-panels.md): Two to four full-screen story panels that slide sideways as buyers scroll.
+- [Slideshow](https://mtergel.github.io/playtime-docs/en/sections/slideshow.md): Full-width slides with a heading, text, button and a shaped picture.
+- [Social gallery](https://mtergel.github.io/playtime-docs/en/sections/social-gallery.md): A big heading with photos drifting around it, and your social links.
+- [Stats around a picture](https://mtergel.github.io/playtime-docs/en/sections/stats-reveal.md): A shaped picture with up to four big-number cards around it.
+- [Reviews](https://mtergel.github.io/playtime-docs/en/sections/testimonials.md): Written reviews as cards, running on their own or swiped by buyers.
+- [Video testimonials](https://mtergel.github.io/playtime-docs/en/sections/video-testimonials.md): A carousel of short customer videos with their names.
+- [Animations](https://mtergel.github.io/playtime-docs/en/settings/animations.md): Which parts of the page move as buyers scroll.
+- [Badges](https://mtergel.github.io/playtime-docs/en/settings/badges.md): Sale, sold out, New and your own badges on product cards.
+- [Buttons](https://mtergel.github.io/playtime-docs/en/settings/buttons.md): How buttons look and move when pointed at.
+- [Cart](https://mtergel.github.io/playtime-docs/en/settings/cart.md): Whether the cart opens as a drawer or a page, and what it offers.
+- [Color schemes](https://mtergel.github.io/playtime-docs/en/settings/color-schemes.md): The five colour schemes every section picks from.
+- [Custom CSS](https://mtergel.github.io/playtime-docs/en/settings/custom-css.md): Your own CSS for the whole store.
+- [Layout](https://mtergel.github.io/playtime-docs/en/settings/layout.md): Page width, margins, corner rounding and section edges.
+- [Logo and favicon](https://mtergel.github.io/playtime-docs/en/settings/logo-and-favicon.md): Your logo, its height and the icon in the browser tab.
+- [Product cards](https://mtergel.github.io/playtime-docs/en/settings/product-cards.md): The photo, chips, brand and quick button on product cards.
+- [Search](https://mtergel.github.io/playtime-docs/en/settings/search.md): What search suggests while buyers type.
+- [Social media](https://mtergel.github.io/playtime-docs/en/settings/social-media.md): Links to your social accounts, used in the footer and elsewhere.
+- [Sticker colors](https://mtergel.github.io/playtime-docs/en/settings/sticker-colors.md): The three colour pairs stickers and badges use.
+- [Typography](https://mtergel.github.io/playtime-docs/en/settings/typography.md): Fonts, heading size, weight and spacing.
+- [Common settings](https://mtergel.github.io/playtime-docs/en/start/common-settings.md): Settings that mean the same thing in every section.
+- [Edit the theme](https://mtergel.github.io/playtime-docs/en/start/editor.md): Add, move and hide sections, then publish.
+- [Install](https://mtergel.github.io/playtime-docs/en/start/install.md): Add Playtime to your store and make it live.
+- [Update](https://mtergel.github.io/playtime-docs/en/start/update.md): Move to a newer version of Playtime.
+
+## Монгол
+
+- [Тэмдэг](https://mtergel.github.io/playtime-docs/blocks/badge.md): Богино бичигтэй жижиг туг эсвэл дүрс.
+- [Товч](https://mtergel.github.io/playtime-docs/blocks/button.md): Бичиг, холбоостой нэг товч.
+- [Товчнууд](https://mtergel.github.io/playtime-docs/blocks/buttons.md): Нэг ба түүнээс олон товчтой мөр.
+- [Дэд гарчиг](https://mtergel.github.io/playtime-docs/blocks/eyebrow.md): Гарчгийн дээрх жижиг мөр. Дүрс эсвэл навчин чимэглэл нэмж болно.
+- [Гарчиг](https://mtergel.github.io/playtime-docs/blocks/heading.md): Гарчиг. Хэдэн үгийг онцолж өнгөт дэвсгэр дээр гаргана.
+- [Дүрс тэмдэг](https://mtergel.github.io/playtime-docs/blocks/icon.md): Нэг дүрс.
+- [Үнэлгээний шошго](https://mtergel.github.io/playtime-docs/blocks/rating-pill.md): Од, богино бичиг. Хавтгай эсвэл давхарласан хэлбэртэй.
+- [Зай](https://mtergel.github.io/playtime-docs/blocks/spacer.md): Блокуудын хоорондох хоосон зай.
+- [Наалт](https://mtergel.github.io/playtime-docs/blocks/sticker.md): Богино үгтэй дугуй наалт. Картын буланд өлгөж болно.
+- [Текст](https://mtergel.github.io/playtime-docs/blocks/text.md): Текстийн догол мөр.
+- [Гүйдэг мөр](https://mtergel.github.io/playtime-docs/blocks/ticker.md): Мөрөөр гүйх богино хэллэгүүд.
+- [Шинэчлэл](https://mtergel.github.io/playtime-docs/changelog.md): Playtime загварын хувилбар бүрийн өөрчлөлт.
+- [Мэдэгдлийн мөр](https://mtergel.github.io/playtime-docs/global/announcement-bar.md): Толгой хэсгийн дээрх богино мэдэгдлийн мөр.
+- [Хөл хэсэг](https://mtergel.github.io/playtime-docs/global/footer.md): Хуудас бүрийн доод хэсэг: цэс, мэдээлэл авах бүртгэл, сошиал холбоос, төлбөрийн тэмдэг.
+- [Толгой хэсэг](https://mtergel.github.io/playtime-docs/global/header.md): Хуудас бүрийн дээд хэсэг: лого, цэс, хайлт, хэрэглэгч, сагс.
+- [Өргөн цэс](https://mtergel.github.io/playtime-docs/global/mega-menu.md): Цэсний дээд түвшний холбоосын өргөн самбарт зураг, карт эсвэл бараа.
+- [Түгээмэл асуудал](https://mtergel.github.io/playtime-docs/help/troubleshooting.md): Playtime загварт түгээмэл тохиолддог асуудлууд.
+- [404 хуудас](https://mtergel.github.io/playtime-docs/pages/main-404.md): Холбоос буруу үед харагдах хуудас.
+- [Нийтлэл](https://mtergel.github.io/playtime-docs/pages/main-article.md): Нэг блог нийтлэл: гарчиг, зураг, текст, сэтгэгдэл.
+- [Блогийн нийтлэлүүд](https://mtergel.github.io/playtime-docs/pages/main-blog.md): Блогийн нийтлэлүүдийн жагсаалт.
+- [Сагс](https://mtergel.github.io/playtime-docs/pages/main-cart.md): Сагсны хуудас: бараа, тоо ширхэг, тэмдэглэл, төлбөр төлөх.
+- [Цуглуулгын бүтээгдэхүүн](https://mtergel.github.io/playtime-docs/pages/main-collection.md): Цуглуулгын бараанууд, шүүлтүүр, эрэмбэлэлтийн хамт.
+- [Цуглуулгын жагсаалт](https://mtergel.github.io/playtime-docs/pages/main-collection-list.md): Бүх цуглуулгыг жагсаах хуудас.
+- [Хуудас](https://mtergel.github.io/playtime-docs/pages/main-page.md): «Хуудсууд»-д бичсэн хуудасны агуулга, жишээ нь «Бидний тухай».
+- [Нууц үг](https://mtergel.github.io/playtime-docs/pages/main-password.md): Дэлгүүр нууц үгтэй үед зочдод харагдах хуудас.
+- [Бодлого](https://mtergel.github.io/playtime-docs/pages/main-policy.md): Дэлгүүрийн бодлого: буцаалт, хүргэлт, нууцлал, нөхцөл.
+- [Бүтээгдэхүүний мэдээлэл](https://mtergel.github.io/playtime-docs/pages/main-product.md): Барааны хуудас: зураг, үнэ, сонголт, сагсанд нэмэх товч, бусад блок.
+- [Хайлтын үр дүн](https://mtergel.github.io/playtime-docs/pages/main-search.md): Хайлтын үр дүн, шүүлтүүрийн хамт.
+- [Загварын багцууд](https://mtergel.github.io/playtime-docs/presets.md): Playtime, Picnic, Meadow багцын ялгаа.
+- [Аппын худалдан авах товч](https://mtergel.github.io/playtime-docs/recipes/app-buy-button.md): Суулгасан аппын блокийг бүтээгдэхүүний хуудсанд нэмэх.
+- [Картын зургийг тааруулах](https://mtergel.github.io/playtime-docs/recipes/card-photos.md): Зургийн хэлбэр, харагдацыг барааныхаа зурагт тааруулах.
+- [Карт дээр онцлог нэмэх](https://mtergel.github.io/playtime-docs/recipes/feature-chips.md): Барааны шошгоор картын үнийн доор дүрс тэмдэгтэй товч онцлог гаргах.
+- [Утсанд тусдаа слайд зураг](https://mtergel.github.io/playtime-docs/recipes/phone-slide.md): Слайдшоунд утсанд зориулсан босоо зураг тавих.
+- [Барааны зургийн байрлал](https://mtergel.github.io/playtime-docs/recipes/product-gallery.md): Бүтээгдэхүүний хуудасны зургуудыг компьютер дээр хэрхэн харуулахаа сонгох.
+- [Слайд дээр тунгалаг толгой](https://mtergel.github.io/playtime-docs/recipes/transparent-header.md): Толгой хэсгийг эхний слайдын зураг дээр тунгалаг байрлуулах.
+- [Уриалга](https://mtergel.github.io/playtime-docs/sections/call-to-action.md): Нэг мессеж, товч, зураг эсвэл видео бүхий хэсэг.
+- [Цуглуулгын картууд](https://mtergel.github.io/playtime-docs/sections/collection-cards.md): Цуглуулга бүрт нэг өнгөт карт.
+- [Харьцуулах хүснэгт](https://mtergel.github.io/playtime-docs/sections/comparison-table.md): Таны барааг бусадтай харьцуулах мөрүүд.
+- [Холбоо барих маягт](https://mtergel.github.io/playtime-docs/sections/contact-form.md): Холбоо барих маягт ба холбоо барих мэдээлэл.
+- [Цаг тоолуурт баннер](https://mtergel.github.io/playtime-docs/sections/countdown-banner.md): Хугацаа тоолох цаг, зургийн эгнээтэй хямдралын карт.
+- [Түгээмэл асуулт](https://mtergel.github.io/playtime-docs/sections/faq.md): Дарахад хариулт нь нээгддэг асуултууд.
+- [Блогийн нийтлэлүүд](https://mtergel.github.io/playtime-docs/sections/featured-blog.md): Нэг блогийн сүүлийн нийтлэлүүдийн гүйдэг жагсаалт.
+- [Онцлох бүтээгдэхүүн](https://mtergel.github.io/playtime-docs/sections/featured-product.md): Нэг барааны зураг, үнэ, сонголт, сагсанд нэмэх товч бүхий хэсэг.
+- [Худалдан авах зураг](https://mtergel.github.io/playtime-docs/sections/hotspots.md): Цэг бүр нь бараа эсвэл онцлогийг харуулдаг өргөн зураг.
+- [Зураг ба текст](https://mtergel.github.io/playtime-docs/sections/image-with-text.md): Хөгжилтэй хэлбэртэй зураг ба текст.
+- [Логоны тууз](https://mtergel.github.io/playtime-docs/sections/logo-strip.md): Хамтрагч эсвэл хэвлэлийн логонууд гүйж харагдана.
+- [Гүйдэг бичиг](https://mtergel.github.io/playtime-docs/sections/marquee.md): Хуудсаар гүйх богино хэллэгүүдийн мөр.
+- [Зурагтай табууд](https://mtergel.github.io/playtime-docs/sections/media-tabs.md): Дарахад зураг, видео солигддог табууд.
+- [Дүрстэй баганууд](https://mtergel.github.io/playtime-docs/sections/multicolumn.md): Давуу тал эсвэл алхмыг дүрс, зураг, богино текстээр харуулах баганууд.
+- [Мэдээллийн захидал](https://mtergel.github.io/playtime-docs/sections/newsletter.md): Имэйлээр мэдээлэл авах бүртгэлийн карт.
+- [Бүтээгдэхүүний гүйдэг жагсаалт](https://mtergel.github.io/playtime-docs/sections/product-carousel.md): Том гарчиг, табтай барааны жагсаалт.
+- [Танд таалагдаж магадгүй](https://mtergel.github.io/playtime-docs/sections/product-recommendations.md): Тухайн бараатай холбоотой бараанууд.
+- [Бичвэр](https://mtergel.github.io/playtime-docs/sections/rich-text.md): Гарчиг, текст, товч.
+- [Гүйдэг самбарууд](https://mtergel.github.io/playtime-docs/sections/scroll-panels.md): Гүйлгэхэд хажуу тийш шилждэг 2–4 бүтэн дэлгэцийн самбар.
+- [Слайдшоу](https://mtergel.github.io/playtime-docs/sections/slideshow.md): Гарчиг, текст, товч, хэлбэртэй зурагтай бүтэн өргөний слайдууд.
+- [Сошиал галерей](https://mtergel.github.io/playtime-docs/sections/social-gallery.md): Том гарчиг, эргэн тойронд нь хөвөх зурагнууд, сошиал холбоосууд.
+- [Зургийн эргэн тойронд тоо](https://mtergel.github.io/playtime-docs/sections/stats-reveal.md): Хэлбэртэй зураг, эргэн тойронд нь дөрөв хүртэл том тоотой карт.
+- [Сэтгэгдэл](https://mtergel.github.io/playtime-docs/sections/testimonials.md): Сэтгэгдлийн картууд.
+- [Хэрэглэгчдийн сэтгэгдэл](https://mtergel.github.io/playtime-docs/sections/video-testimonials.md): Хэрэглэгчдийн богино видео сэтгэгдлийн гүйдэг жагсаалт.
+- [Хөдөлгөөн](https://mtergel.github.io/playtime-docs/settings/animations.md): Гүйлгэхэд хуудасны аль хэсэг хөдлөх.
+- [Тэмдэглэгээ](https://mtergel.github.io/playtime-docs/settings/badges.md): Барааны карт дээрх хямдрал, дууссан, шинэ болон өөрийн тэмдэг.
+- [Товч](https://mtergel.github.io/playtime-docs/settings/buttons.md): Товчны харагдац, хулгана очиход өөрчлөгдөх байдал.
+- [Сагс](https://mtergel.github.io/playtime-docs/settings/cart.md): Сагс хажуугаас эсвэл хуудсаар нээгдэх, түүнд юу харагдах.
+- [Өнгөний схем](https://mtergel.github.io/playtime-docs/settings/color-schemes.md): Хэсэг бүрийн сонгох таван өнгөний схем.
+- [Өөрийн CSS](https://mtergel.github.io/playtime-docs/settings/custom-css.md): Бүх дэлгүүрт хэрэглэгдэх өөрийн CSS.
+- [Байршил](https://mtergel.github.io/playtime-docs/settings/layout.md): Хуудасны өргөн, захын зай, булангийн дугуйрал, хэсгийн ирмэг.
+- [Лого ба фавикон](https://mtergel.github.io/playtime-docs/settings/logo-and-favicon.md): Лого, түүний өндөр, хөтчийн табын дүрс.
+- [Барааны карт](https://mtergel.github.io/playtime-docs/settings/product-cards.md): Барааны картын зураг, шошго, брэнд, шуурхай товч.
+- [Хайлт](https://mtergel.github.io/playtime-docs/settings/search.md): Бичиж байхад хайлт юу санал болгох.
+- [Сошиал хаяг](https://mtergel.github.io/playtime-docs/settings/social-media.md): Сошиал хаягуудын холбоос. Хөл хэсэг болон бусад газар ашиглагдана.
+- [Наалтын өнгө](https://mtergel.github.io/playtime-docs/settings/sticker-colors.md): Наалт, тэмдэгт хэрэглэгдэх гурван өнгөний хос.
+- [Үсгийн хэв](https://mtergel.github.io/playtime-docs/settings/typography.md): Фонт, гарчгийн хэмжээ, тод байдал, зай.
+- [Нийтлэг тохиргоо](https://mtergel.github.io/playtime-docs/start/common-settings.md): Бүх хэсэгт ижил утгатай тохиргоонууд.
+- [Загвар засах](https://mtergel.github.io/playtime-docs/start/editor.md): Хэсэг нэмэх, зөөх, нуух, өөрчлөлтөө нийтлэх.
+- [Суулгах](https://mtergel.github.io/playtime-docs/start/install.md): Playtime загварыг дэлгүүртээ суулгаж идэвхжүүлнэ.
+- [Шинэчлэх](https://mtergel.github.io/playtime-docs/start/update.md): Playtime загварын шинэ хувилбар руу шилжинэ.
